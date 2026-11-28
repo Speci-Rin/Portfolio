@@ -10,4 +10,4 @@ draft: false
 ![Master Copy of Roberto Ferri's Come Veleno 2023](ComeVelenoMasterCopy.png)
 
 Oil on Canvas&emsp;
-2026-10-26
+2026-11-10

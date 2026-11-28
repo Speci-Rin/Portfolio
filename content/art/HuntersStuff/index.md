@@ -9,4 +9,5 @@ draft: false
 ---
 ![Still Life consisting of a horse skull, hand statue, lamp, and giraffe statue](HunterStuff.png)
 
-Oil on Canvas
+Oil on Canvas&emsp;
+2026-10-13

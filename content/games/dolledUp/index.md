@@ -29,5 +29,53 @@ My role in this project was a 2D artist.
 
 As one of two artists, I was tasked with creating half of the assets in the game. In total, we made about 60 unique assets with three to four color variations for each asset. I created and designed all items. Then, I drew a version meant to be displayed off the doll before passing it to the other artist to draw the same model on the doll. I also drew the thumbs up assets and large paper asset. &emsp;
 
-## Assets
-<!--![Pencil drawing of early character designs with mechanical spider legs coming out of a back pack](EarlyCharacterDesign.png)-->
+## Some Base Assets
+
+### Approval Hands
+![Thumbs up left hand](Dolly_thumbsUpLeft.png) 
+![Thumbs up right hand](Dolly_thumbsUpRight.png)
+
+### Accessories
+![ball and cup](Dolly_BallAndCup.png)
+![book](Dolly_book.png)
+![paint brush](Dolly_paintBrush.png)
+![shovel](Dolly_shovel.png)
+![Stethoscope](Dolly_Stethoscope.png)
+
+### Hats
+![bowler hat](Dolly_bowler.png)
+![cowboy hat](Dolly_cowboy.png)
+![Sunhat](Dolly_sunhat.png)
+![tophat](Dolly_tophat.png)
+
+### Hair
+![long wavy hair](Dolly_Long_Hair.png)
+![medium curly hair](Dolly_Med_Hair.png)
+![bowl cut hair](Dolly_Shorts_Hair.png)
+
+### Tops
+![button up shirt](Dolly_buttonUp.png)
+![tank top](Dolly_tank.png)
+![t-shirt](Dolly_tShirt.png)
+
+### Bottoms
+![dress pants](Dolly_pants.png)
+![jean shorts](Dolly_short.png)
+![skirt](Dolly_skirt.png)
+
+### Dress
+![dress](Dolly_dress.png)
+
+### Shoes
+![boots](Dolly_boots.png)
+![heeled doll shoes](Dolly_heels.png)
+![loafers](Dolly_loafers.png)
+![sandals](Dolly_sandals.png)
+
+### Letters
+![Letter 1](Dolly_Letter1.png)
+![Letter 2](Dolly_Letter2.png)
+![New Management Notice](Dolly_Management.png)
+![Termination Letter](Dolly_TerminationLetter.png)
+![Thank you Letter 1](Dolly_ThankYou1.png)
+![Thank you Letter 2](Dolly_ThankYou2.png)
