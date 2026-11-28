@@ -5,7 +5,7 @@ description: "An ARG meant to show high school students the creative technology 
 date: 2026-04-28
 showTableOfContents: true
 showHero: true
-draft: false
+draft: true
 ---
 Fall Semester 2026
 
