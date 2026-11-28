@@ -1,5 +1,5 @@
 ---
-title: CMU ARG
+title: Carnegie Mellon ARG Internship
 tags: ["Internship", "Outside Clients","ARG", "Narrative Writing", "Puzzle Making", "Carnegie Mellon University", "Entertainment Technology Center", "2026"]
 description: "An ARG meant to show high school students the creative technology options they have in Pittsburgh. We also tested how AI could or could not facilitate managing an ARG."
 date: 2026-04-28
