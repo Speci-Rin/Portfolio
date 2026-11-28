@@ -6,6 +6,8 @@ showTableOfContents: true
 showHero: true
 draft: false
 ---
+10-09-2025&emsp;
+
 ### Abstract
 Game designers have different ways in approaching creating games. This paper examines these methods through the characters in the game Inscryption labeled as “Scrybes.” These characters were used as a basis on which to build a game designer taxonomy, similar to how there have been player type taxonomies. This new way of categorizing game designers will split the different types into four categories, mirroring the four characters in Inscryption. Then, this taxonomy will be compared to player type taxonomies, such as Barthle’s Taxonomy of Player Types and the taxonomy in Ron Edwards’s System Does Matter. Through organizing different game designers in these categories, we will be able to better understand their games and characteristics within these games.
 
@@ -37,6 +39,8 @@ In the end, designers use elements from each area to create their games, but the
 	
 
 ### References
-Aarseth, E. (2012). A narrative theory of games. Proceedings of the International Conference on the Foundations of Digital Games, 129–133. https://doi.org/10.1145/2282338.2282365
-Edwards, R. (2004, January 28). System Does Matter. The Forge. www.indie-rpgs.com/_articles/system_does_matter.html
+Aarseth, E. (2012). A narrative theory of games. Proceedings of the International Conference on the Foundations of Digital Games, 129–133. https://doi.org/10.1145/2282338.2282365&emsp;
+
+Edwards, R. (2004, January 28). System Does Matter. The Forge. www.indie-rpgs.com/_articles/system_does_matter.html&emsp;
+
 Kumar, J., Herger, M., & Friis Dam, R. (2017, January 18). Bartle’s player types for gamification. IxDF - Interaction Design Foundation. https://ixdf.org/literature/article/bartle-s-player-types-for-gamification

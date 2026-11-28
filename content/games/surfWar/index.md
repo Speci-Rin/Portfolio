@@ -39,7 +39,6 @@ In order for this game to succeed, we created deliverables to achieve throughout
 Through this process, I overcame different challenges that came with designing around movement with six degrees of freedom and learning Blender. With the former, I used touchstones such as *Overload* and *Fly Dangerous*. Elements I translated into a fishtank were vertical obstacles that a player could move around in different ways. In a future level, I hope to include a cave system, so the player does not know which way is up or down. For Blender, my main obstacle was learning the software. For each mistake, I would often have to redo most of my work. By the end, I was able to get a hang of the program and could create and animate assets effectively.
 <video width="400" controls>
   <source src="SurfWar_LobsterAnim.mp4" type="video/mp4">
-  <source src="SurfWar_LobsterAnim.ogg" type="video/ogg">
   Your browser does not support HTML video.
 </video>
 
