@@ -21,7 +21,7 @@
   weight = 4
 
 [[main]]
-  name = "Games"
+  name = "Game Portfolio"
   pageRef = "games"
   weight = 3
 
@@ -36,11 +36,11 @@
   pageRef = "writing"
   weight = 20
 
-#[[main]]
-#  name = "Art"
-#  parent = "Portfolio"
-#  pageRef = "art"
-#  weight = 20
+[[main]]
+  name = "Art"
+  parent = "Sidequests"
+  pageRef = "art"
+  weight = 20
 
 #[[main]]
 #  name = "Design Docs"

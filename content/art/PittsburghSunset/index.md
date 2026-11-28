@@ -9,4 +9,5 @@ draft: false
 ---
 ![Sunset of the city of Pittsburgh as seen in North Oakland](PittsburghSunset.png)
 
-Oil on Canvas
+Oil on Canvas&emsp;
+2024-01-01

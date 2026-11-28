@@ -9,4 +9,5 @@ draft: false
 ---
 ![Skulls from the catecombs of Paris layered on top of one another](EveryoneIsEqualInDeath.png)
 
-Oil on Canvas
+Oil on Canvas&emsp;
+2026-10-26
