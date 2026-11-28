@@ -13,6 +13,8 @@ Play
 {{< /button >}}
 &emsp;
 
+02-08-2026&emsp;
+
 ### Overview
 
 Red Debt Redemption is a shooting game where the player must make choices and build skills to overcome their debt, which appear in the form of various monsters. The player makes decisions about their in-game life choices, which in turn effect the amount of debt they must pay off later.

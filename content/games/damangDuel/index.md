@@ -17,6 +17,8 @@ Play Through Video
 {{< /button >}}
 &emsp;
 
+04-28-2026&emsp;
+
 ## Background
 &emsp;
 Growing up, I had always heard stories from my lola about her childhood, growing up in the Philippines. One such story that had always stood out to me was her experience of spider fighting. She told me how she would collect spiders from trees, store them in matchboxes, then take them to school to battle the other children. consisted of a single stick with each spider placed on either end. The spider who was killed first lost and the other spider would win. There would also be small bets involving candies, spiders, and small amounts of money. My lola always bragged of winning every single fight she had entered.

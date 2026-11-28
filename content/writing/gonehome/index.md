@@ -6,6 +6,8 @@ showTableOfContents: true
 showHero: true
 draft: false
 ---
+October 2025&emsp;
+
 The story in the game Gone Home is one that is best conveyed in the medium of video games. Any other format would not have the same effect on the audience. To quote Henry Jenkins in Game Design as Narrative Architecture, “Game Designers don’t simply tell stories, they create worlds and sculpt spaces.” This reading encapsulates how the immersive nature of games stimulates the player’s emotions by making them feel as if they are a part of the world in a way other mediums, such as writing or film, cannot achieve. &emsp;
 
 Jenkins’ commentary about how amusement parks create an immersive environment for their visitors through existing tropes and familiar stories particularly stands out as an exemplary use of the setting to create a specific atmosphere and mood. Gone Home uses this exact technique when conveying how the main character, Katie, is feeling while she searches for her sister, Sam. The game uses tropes from the horror genre despite not having anything directly scary or threatening. This environment primes the player’s expectation and builds anticipation that something shocking is about to happen. &emsp;
