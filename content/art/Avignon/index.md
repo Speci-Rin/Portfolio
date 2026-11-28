@@ -5,7 +5,7 @@ description: "A street in avignon with colorful bandanas hanging overhead."
 date: 2026-10-26
 showTableOfContents: true
 showHero: true
-draft: false
+draft: true
 ---
 ![A street in avignon with colorful bandanas hanging overhead](SummerInAvignon.png)
 
