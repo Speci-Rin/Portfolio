@@ -7,7 +7,7 @@
 
 Focused on game design with experience in programming, art, and project management. Excellent organization, communication, and team leadership, with experience ensuring deliverables are completed on time.
 
-{{< button href="KatharineTenaResume.pdf" target="_blank" >}}
+{{< button href="KatharineTena_Resume.pdf" target="_blank" >}}
 View Resume PDF
 {{< /button >}}
 
@@ -75,6 +75,12 @@ View Resume PDF
 **Expected Spring 2027**
 - Will provide instructional support by facilitating discussions and communication with students
 
+**CMU ARG Narrative Designer - Internship**
+**Fall Semester 2026**
+- Project under Carnegie Mellon University’s Entertainment Technology Center
+- Wrote lore and designed ARG puzzles
+- Meant to show high school students creative technology 
+- Funded by an AI grant
 
 **Pitt Climbing Wall Instructor and Manager**
 **2024-present**
@@ -83,7 +89,6 @@ View Resume PDF
 - Scheduled and Trained Instructors
 
 **Lead Barkada Choreographer**
-
 **2024-present**
 
 - Created Choreography for a modern Filipino Dance Team
